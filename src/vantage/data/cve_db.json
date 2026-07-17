@@ -1,0 +1,322 @@
+[
+  {
+    "cve_id": "CVE-2023-38408",
+    "product": "OpenSSH",
+    "severity": "critical",
+    "cvss": 9.8,
+    "description": "Remote code execution in ssh-agent PKCS#11 forwarding.",
+    "constraints": { "<": "9.3p2" }
+  },
+  {
+    "cve_id": "CVE-2024-6387",
+    "product": "OpenSSH",
+    "severity": "critical",
+    "cvss": 8.1,
+    "description": "regreSSHion: unauthenticated RCE via signal handler race condition.",
+    "constraints": { ">=": "8.5p1", "<": "9.8" }
+  },
+  {
+    "cve_id": "CVE-2021-41617",
+    "product": "OpenSSH",
+    "severity": "high",
+    "cvss": 7.0,
+    "description": "Privilege escalation via AuthorizedKeysCommand/AuthorizedPrincipalsCommand groups.",
+    "constraints": { ">=": "6.2", "<": "8.8" }
+  },
+  {
+    "cve_id": "CVE-2018-15473",
+    "product": "OpenSSH",
+    "severity": "medium",
+    "cvss": 5.3,
+    "description": "Username enumeration via malformed authentication requests.",
+    "constraints": { "<": "7.7" }
+  },
+  {
+    "cve_id": "CVE-2016-6210",
+    "product": "OpenSSH",
+    "severity": "medium",
+    "cvss": 5.9,
+    "description": "User enumeration via timing side channel in password hashing.",
+    "constraints": { "<": "7.3" }
+  },
+  {
+    "cve_id": "CVE-2016-0777",
+    "product": "OpenSSH",
+    "severity": "medium",
+    "cvss": 6.5,
+    "description": "Client roaming information leak may expose private keys.",
+    "constraints": { ">=": "5.4", "<": "7.1p2" }
+  },
+  {
+    "cve_id": "CVE-2020-14145",
+    "product": "OpenSSH",
+    "severity": "medium",
+    "cvss": 5.9,
+    "description": "Observable discrepancy enabling man-in-the-middle during host key exchange.",
+    "constraints": { ">=": "5.7", "<": "8.5" }
+  },
+  {
+    "cve_id": "CVE-2021-42013",
+    "product": "Apache",
+    "severity": "critical",
+    "cvss": 9.8,
+    "description": "Path traversal and remote code execution (incomplete fix for CVE-2021-41773).",
+    "constraints": { ">=": "2.4.49", "<=": "2.4.50" }
+  },
+  {
+    "cve_id": "CVE-2023-25690",
+    "product": "Apache",
+    "severity": "critical",
+    "cvss": 9.8,
+    "description": "HTTP request smuggling via mod_proxy with certain RewriteRule/ProxyPassMatch rules.",
+    "constraints": { ">=": "2.4.0", "<": "2.4.56" }
+  },
+  {
+    "cve_id": "CVE-2021-40438",
+    "product": "Apache",
+    "severity": "critical",
+    "cvss": 9.0,
+    "description": "mod_proxy SSRF via crafted request URI to an origin server.",
+    "constraints": { "<=": "2.4.48" }
+  },
+  {
+    "cve_id": "CVE-2021-41773",
+    "product": "Apache",
+    "severity": "high",
+    "cvss": 7.5,
+    "description": "Path traversal allowing access to files outside the document root.",
+    "constraints": { "==": "2.4.49" }
+  },
+  {
+    "cve_id": "CVE-2019-0211",
+    "product": "Apache",
+    "severity": "high",
+    "cvss": 7.8,
+    "description": "Local privilege escalation from a worker process to the parent (root).",
+    "constraints": { ">=": "2.4.17", "<=": "2.4.38" }
+  },
+  {
+    "cve_id": "CVE-2017-7679",
+    "product": "Apache",
+    "severity": "high",
+    "cvss": 7.5,
+    "description": "mod_mime buffer over-read via a malicious Content-Type response header.",
+    "constraints": { ">=": "2.2.0", "<=": "2.4.25" }
+  },
+  {
+    "cve_id": "CVE-2022-31813",
+    "product": "Apache",
+    "severity": "high",
+    "cvss": 7.5,
+    "description": "mod_proxy may drop X-Forwarded-* headers, enabling IP-based auth bypass.",
+    "constraints": { "<": "2.4.54" }
+  },
+  {
+    "cve_id": "CVE-2013-2028",
+    "product": "nginx",
+    "severity": "critical",
+    "cvss": 9.8,
+    "description": "Stack buffer overflow via chunked transfer encoding enabling RCE/DoS.",
+    "constraints": { ">=": "1.3.9", "<=": "1.4.0" }
+  },
+  {
+    "cve_id": "CVE-2021-23017",
+    "product": "nginx",
+    "severity": "high",
+    "cvss": 7.7,
+    "description": "Off-by-one heap write in the DNS resolver enabling potential RCE.",
+    "constraints": { ">=": "0.6.18", "<=": "1.20.0" }
+  },
+  {
+    "cve_id": "CVE-2017-7529",
+    "product": "nginx",
+    "severity": "high",
+    "cvss": 7.5,
+    "description": "Integer overflow in the range filter can leak cached memory contents.",
+    "constraints": { ">=": "0.5.6", "<=": "1.13.2" }
+  },
+  {
+    "cve_id": "CVE-2019-20372",
+    "product": "nginx",
+    "severity": "medium",
+    "cvss": 5.3,
+    "description": "HTTP request smuggling via error_page misrouting of requests.",
+    "constraints": { "<": "1.17.7" }
+  },
+  {
+    "cve_id": "CVE-2011-2523",
+    "product": "vsftpd",
+    "severity": "critical",
+    "cvss": 9.8,
+    "description": "Backdoor in the 2.3.4 distribution opens a root shell on port 6200.",
+    "constraints": { "==": "2.3.4" }
+  },
+  {
+    "cve_id": "CVE-2015-3306",
+    "product": "ProFTPD",
+    "severity": "critical",
+    "cvss": 9.8,
+    "description": "mod_copy allows unauthenticated arbitrary file read/write (SITE CPFR/CPTO).",
+    "constraints": { "==": "1.3.5" }
+  },
+  {
+    "cve_id": "CVE-2019-12815",
+    "product": "ProFTPD",
+    "severity": "critical",
+    "cvss": 9.8,
+    "description": "Arbitrary file copy via mod_copy without authentication.",
+    "constraints": { ">=": "1.3.5", "<": "1.3.6" }
+  },
+  {
+    "cve_id": "CVE-2019-10149",
+    "product": "Exim",
+    "severity": "critical",
+    "cvss": 9.8,
+    "description": "Return of the WIZard: remote command execution via crafted recipient address.",
+    "constraints": { ">=": "4.87", "<=": "4.91" }
+  },
+  {
+    "cve_id": "CVE-2019-15846",
+    "product": "Exim",
+    "severity": "critical",
+    "cvss": 9.8,
+    "description": "RCE via a crafted TLS SNI/peer name with certain configurations.",
+    "constraints": { "<": "4.92.2" }
+  },
+  {
+    "cve_id": "CVE-2020-28018",
+    "product": "Exim",
+    "severity": "critical",
+    "cvss": 9.8,
+    "description": "Use-after-free in the SMTP listener (part of the 21Nails set) enabling RCE.",
+    "constraints": { "<": "4.94.2" }
+  },
+  {
+    "cve_id": "CVE-2019-11500",
+    "product": "Dovecot",
+    "severity": "critical",
+    "cvss": 9.8,
+    "description": "Pre-auth out-of-bounds write in IMAP/ManageSieve NUL-byte handling.",
+    "constraints": { "<": "2.3.7.2" }
+  },
+  {
+    "cve_id": "CVE-2020-12100",
+    "product": "Dovecot",
+    "severity": "medium",
+    "cvss": 5.3,
+    "description": "Resource exhaustion via deeply nested MIME parts during parsing.",
+    "constraints": { "<": "2.3.11" }
+  },
+  {
+    "cve_id": "CVE-2016-6662",
+    "product": "MySQL",
+    "severity": "critical",
+    "cvss": 9.8,
+    "description": "Malicious config injection allows arbitrary code execution as root.",
+    "constraints": { "<=": "5.7.14" }
+  },
+  {
+    "cve_id": "CVE-2012-2122",
+    "product": "MySQL",
+    "severity": "high",
+    "cvss": 7.5,
+    "description": "Authentication bypass via a memcmp timing flaw in password checks.",
+    "constraints": { ">=": "5.1.0", "<=": "5.5.23" }
+  },
+  {
+    "cve_id": "CVE-2021-27928",
+    "product": "MariaDB",
+    "severity": "high",
+    "cvss": 7.8,
+    "description": "Arbitrary code execution via the wsrep_provider / wsrep_notify_cmd settings.",
+    "constraints": { "<": "10.5.9" }
+  },
+  {
+    "cve_id": "CVE-2022-27376",
+    "product": "MariaDB",
+    "severity": "medium",
+    "cvss": 5.3,
+    "description": "Server crash (DoS) via a crafted query in the Item subsystem.",
+    "constraints": { ">=": "10.0.0", "<": "10.6.8" }
+  },
+  {
+    "cve_id": "CVE-2022-0543",
+    "product": "Redis",
+    "severity": "critical",
+    "cvss": 10.0,
+    "description": "Lua sandbox escape enabling remote code execution (Debian/Ubuntu packaging).",
+    "constraints": { "<": "6.2.7" }
+  },
+  {
+    "cve_id": "CVE-2021-32625",
+    "product": "Redis",
+    "severity": "high",
+    "cvss": 7.5,
+    "description": "Integer overflow via STRALGO LCS enabling heap corruption.",
+    "constraints": { ">=": "6.0.0", "<": "6.2.4" }
+  },
+  {
+    "cve_id": "CVE-2023-28425",
+    "product": "Redis",
+    "severity": "medium",
+    "cvss": 5.5,
+    "description": "Denial of service via a specially crafted MSETNX command.",
+    "constraints": { ">=": "7.0.0", "<": "7.0.10" }
+  },
+  {
+    "cve_id": "CVE-2018-19052",
+    "product": "lighttpd",
+    "severity": "medium",
+    "cvss": 5.3,
+    "description": "Path traversal via mod_alias when an alias lacks a trailing slash.",
+    "constraints": { "<": "1.4.50" }
+  },
+  {
+    "cve_id": "CVE-2017-7269",
+    "product": "Microsoft-IIS",
+    "severity": "critical",
+    "cvss": 9.8,
+    "description": "Buffer overflow in the WebDAV ScStoragePathFromUrl function enabling RCE.",
+    "constraints": { "==": "6.0" }
+  },
+  {
+    "cve_id": "CVE-2015-1635",
+    "product": "Microsoft-IIS",
+    "severity": "critical",
+    "cvss": 10.0,
+    "description": "HTTP.sys remote code execution via a crafted Range header (MS15-034).",
+    "constraints": { ">=": "7.5", "<=": "8.5" }
+  },
+  {
+    "cve_id": "CVE-2003-0161",
+    "product": "Sendmail",
+    "severity": "critical",
+    "cvss": 9.8,
+    "description": "Buffer overflow in address prescan enabling remote code execution.",
+    "constraints": { "<": "8.12.9" }
+  },
+  {
+    "cve_id": "CVE-2014-3956",
+    "product": "Sendmail",
+    "severity": "low",
+    "cvss": 3.3,
+    "description": "File descriptor leak to child processes via a crafted mail message.",
+    "constraints": { "<=": "8.14.7" }
+  },
+  {
+    "cve_id": "CVE-2011-1575",
+    "product": "Pure-FTPd",
+    "severity": "medium",
+    "cvss": 5.8,
+    "description": "STARTTLS plaintext command injection before TLS negotiation completes.",
+    "constraints": { "<": "1.0.30" }
+  },
+  {
+    "cve_id": "CVE-2016-7406",
+    "product": "Dropbear",
+    "severity": "high",
+    "cvss": 8.1,
+    "description": "Format string vulnerability in message printing enabling code execution.",
+    "constraints": { "<": "2016.74" }
+  }
+]
